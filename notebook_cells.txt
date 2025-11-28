@@ -1,0 +1,14 @@
+# KSA CNN prototype (PyTorch)
+This notebook trains a small CNN on synthetic images (FakeData). Replace dataset loader with real KSA imagery when available.
+
+import os, torch, pickle
+import matplotlib.pyplot as plt
+from cnn_train import DEVICE
+
+!python cnn_train.py
+
+View the saved plots and model in results/
+
+from PIL import Image
+display(Image.open("results/confusion_matrix.png"))
+display(Image.open("results/train_loss.png"))
